@@ -1,0 +1,13 @@
+{
+  "name": "medspa-front-desk",
+  "version": "0.1.0",
+  "description": "Front-desk playbooks for medspas and aesthetic clinics: answer new leads fast, win back missed calls, ask for Google reviews, and write a safe, booking-only AI receptionist prompt. Handles no medical or health information.",
+  "author": {
+    "name": "DareElevate",
+    "url": "https://dareelevate.com"
+  },
+  "homepage": "https://github.com/dareelevate/medspa-front-desk",
+  "repository": "https://github.com/dareelevate/medspa-front-desk",
+  "license": "MIT",
+  "keywords": ["medspa", "aesthetic clinic", "front desk", "receptionist", "lead follow-up", "reviews", "booking"]
+}
